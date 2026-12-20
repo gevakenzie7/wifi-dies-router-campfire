@@ -1,7 +1,7 @@
 # Wi-Fi Dies Router Campfire
 
 Entry for the make.fun bounty
-[Wi-Fi Dies, One Sentence: The Funny Backup Plan](https://make.fun/c/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8)
+[Wi-Fi Dies, One Sentence: The Funny Backup Plan](https://make.fun/bounty/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8)
 ($2 across 5 places).
 
 ![make.fun competition](https://make.fun/badge/u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8.svg)

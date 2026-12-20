@@ -8,16 +8,25 @@ ENTRY = (
 )
 
 
-def main() -> None:
+def validate(sentence: str) -> None:
+    """Guard the brief: one sentence, in gate, nothing but the joke."""
     # Exactly one sentence: a single full stop, at the very end.
-    assert ENTRY.endswith(".")
-    assert ENTRY.count(".") == 1
-    assert "!" not in ENTRY and "?" not in ENTRY
+    assert sentence.endswith(".")
+    assert sentence.count(".") == 1
+    assert "!" not in sentence and "?" not in sentence
     # Kit gate: 1 to 240 characters; this entry is 128.
-    assert len(ENTRY) == 128
-    assert 1 <= len(ENTRY) <= 240
+    assert len(sentence) == 128
+    assert 1 <= len(sentence) <= 240
     # No links, account names, or file references in the sentence.
-    assert "http" not in ENTRY and "@" not in ENTRY and "/" not in ENTRY
+    assert "http" not in sentence and "@" not in sentence
+    assert "/" not in sentence and "\\" not in sentence
+    # The plan must name the outage and land on the eye-contact sting.
+    assert sentence.startswith("If the Wi-Fi dies,")
+    assert sentence.endswith("make eye contact.")
+
+
+def main() -> None:
+    validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(ENTRY)
